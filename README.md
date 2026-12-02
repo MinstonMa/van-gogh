@@ -18,6 +18,14 @@ Particles move through carefully designed flow fields, creating fluid patterns a
 
 The result is an immersive, interactive interpretation of a timeless masterpiece.
 
+Creative Direction & Development
+
+The inspiration, artistic vision, and overall design of this project originate from my own creative ideas and direction.
+
+AI tools were used to generate and assist with the implementation of the code, translating my concepts and design intentions into an interactive 3D experience.
+
+The creative direction and artistic decisions remain my own, while AI served as a development assistant throughout the process.
+
 Features
 
 3D Particle Reconstruction — Recreates the visual structure and color palette of The Starry Night through a particle-based system.
@@ -32,7 +40,6 @@ Customizable Parameters — Supports adjustments to particle density, motion int
 
 Generative Art — Combines mathematical systems and artistic interpretation to create an evolving digital composition.
 
-
 Acknowledgements
 
 Vincent van Gogh for the artistic inspiration.
@@ -41,6 +48,12 @@ The Three.js community for its powerful 3D graphics ecosystem.
 
 The open-source community for making creative experimentation more accessible.
 
-Created by Minston Ma， DeepSeek， ChatGPT， Claude
+Credits
+
+Creative Direction & Design: Minston Ma
+
+AI-Assisted Code Generation: DeepSeek, ChatGPT, Claude
 
 Exploring the space between art, mathematics, and technology.
+
+Created by Minston Ma
